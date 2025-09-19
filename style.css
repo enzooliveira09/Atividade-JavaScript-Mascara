@@ -1,0 +1,54 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#fundo
+{
+    width: 30%;
+    height: 70vh;
+    border: solid 3px rgb(64, 120, 143);
+    background-color: rgb(214, 214, 214);
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+#formulario
+{
+    text-align: center;
+    margin-top: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#form input
+{
+    height: 40px;
+    border-radius: 10px;
+    border: transparent;
+    background-color: rgb(121, 190, 157);
+    width: 200px;
+    grid-column-start: 2;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+
+#form
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    margin-top: 50px;
+}
+
+#enviar
+{
+    grid-row-start: 8;
+    grid-column-start: 2;
+    margin-top: 20px;
+    width: 100px;
+    margin-left: 50px;
+}
+
+
+

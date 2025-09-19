@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script SRC="arquivo.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="formulario">
+        FORMULÁRIO
+    </div>
+        <div id="fundo">
+            <form action="" id="form">
+                <input type="text" placeholder="Nome" name="" id="input1">
+                <input type="text" placeholder="Endereço" name="" id="input2">
+                <input type="text" placeholder="CEP" name="" id="input3" maxlength="10" oninput= mascaraCep()>
+                <input type="text" placeholder="CPF" name="" id="input4" maxlength="14" oninput= mascaraCpf()>
+                <input type="text" placeholder="Telefone" Aname="" id="input5" maxlength="16" oninput= mascaraTelefone()>
+                <input type="text" placeholder="CNPJ" name="" id="input6" maxlength="19" oninput=mascaraCnpj()>
+                <input type="text" placeholder="Código" name="" id="input7" maxlength="20" oninput= mascaraCodigo()>
+                <button id="enviar">ENVIAR</button>
+            </form>
+        </div>
+</body>
+
+</html>
